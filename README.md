@@ -12,7 +12,7 @@
 
 ## 🌐 Live Demo
 
-🔗 **Live Website:** https://YOUR-LIVE-LINK
+🔗 **Live Website:** [LIVE-LINK](https://converter-hub.netlify.app/)
 
 ---
 
@@ -235,17 +235,15 @@ Contributions are welcome.
 
 # 📬 Contact
 
-**Charan Teja EPURI**
+**Charan Teja Epuri**
 
-🌐 Portfolio (React): https://charan-react-portfolio.vercel.app
+- GitHub: [Profile](https://github.com/charanepuri)
 
-🌐 Portfolio (Django): https://portfolio-site-django.onrender.com
+- Portfolio(Django): [Link](https://portfolio-site-django.onrender.com)
 
-🌐 Portfolio (Flask): https://flask-developer-dashboard-portfolio.onrender.com
+- LinkedIn: [Profile](https://www.linkedin.com/in/charan-teja-972aa9231)
 
-💼 LinkedIn: https://www.linkedin.com/in/charan-teja-972aa9231
-
-🐙 GitHub: https://github.com/charanepuri
+- Portfolio(React): [Link](https://charan-react-portfolio.vercel.app)
 
 ---
 
