@@ -1,0 +1,119 @@
+/* ===========================
+   Color Dashboard
+=========================== */
+
+.color-page {
+
+    max-width: 1200px;
+
+    margin: 0 auto;
+
+    padding: 60px 20px;
+
+}
+
+/* ===========================
+   Heading
+=========================== */
+
+.color-page h1 {
+
+    text-align: center;
+
+    font-size: 2.5rem;
+
+    font-weight: 700;
+
+    color: var(--text-color);
+
+    margin-bottom: 12px;
+
+}
+
+.color-page p {
+
+    text-align: center;
+
+    font-size: 1.05rem;
+
+    color: #6b7280;
+
+    margin-bottom: 45px;
+
+}
+
+/* ===========================
+   Grid
+=========================== */
+
+.tool-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+
+    gap: 28px;
+
+}
+
+/* ===========================
+   Responsive
+=========================== */
+
+@media (max-width:992px) {
+
+    .color-page {
+
+        padding: 50px 18px;
+
+    }
+
+}
+
+@media (max-width:768px) {
+
+    .color-page {
+
+        padding: 40px 16px;
+
+    }
+
+    .color-page h1 {
+
+        font-size: 2rem;
+
+    }
+
+    .color-page p {
+
+        font-size: 1rem;
+
+        margin-bottom: 35px;
+
+    }
+
+}
+
+@media (max-width:480px) {
+
+    .color-page {
+
+        padding: 30px 15px;
+
+    }
+
+    .color-page h1 {
+
+        font-size: 1.75rem;
+
+    }
+
+    .tool-grid {
+
+        grid-template-columns: 1fr;
+
+        gap: 20px;
+
+    }
+
+}

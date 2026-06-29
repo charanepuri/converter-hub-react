@@ -1,0 +1,9 @@
+.unit-select {
+    width: 100%;
+    padding: 15px;
+    font-size: 16px;
+    border-radius: 10px;
+    border: 1px solid #d1d5db;
+    outline: none;
+    cursor: pointer;
+}

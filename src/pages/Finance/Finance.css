@@ -1,0 +1,36 @@
+.finance-page {
+
+    padding: 60px 10%;
+
+}
+
+.finance-page h1 {
+
+    text-align: center;
+
+    margin-bottom: 10px;
+
+}
+
+.finance-page p {
+
+    text-align: center;
+
+    color: gray;
+
+    margin-bottom: 40px;
+
+}
+
+.tool-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(
+        auto-fit,
+        minmax(220px, 1fr)
+    );
+
+    gap: 30px;
+
+}

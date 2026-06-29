@@ -1,0 +1,42 @@
+.mode-select,
+input {
+
+    width: 100%;
+
+    padding: 15px;
+
+    margin-bottom: 20px;
+
+    border: 1px solid #d1d5db;
+
+    border-radius: 10px;
+
+    font-size: 16px;
+
+    outline: none;
+
+}
+
+.percentage-result {
+
+    margin-top: 25px;
+
+    padding: 30px;
+
+    text-align: center;
+
+    background: #eff6ff;
+
+    border-radius: 15px;
+
+}
+
+.percentage-result h1 {
+
+    color: #2563eb;
+
+    font-size: 48px;
+
+    margin-top: 10px;
+
+}

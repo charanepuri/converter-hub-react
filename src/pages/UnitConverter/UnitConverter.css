@@ -1,0 +1,33 @@
+.unit-page{
+
+padding:60px 10%;
+
+}
+
+.unit-page h1{
+
+text-align:center;
+
+margin-bottom:10px;
+
+}
+
+.unit-page p{
+
+text-align:center;
+
+margin-bottom:40px;
+
+color:gray;
+
+}
+
+.tool-grid{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+
+gap:30px;
+
+}

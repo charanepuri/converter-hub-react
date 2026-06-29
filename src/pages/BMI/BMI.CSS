@@ -1,0 +1,63 @@
+.input-group{
+
+display:flex;
+
+flex-direction:column;
+
+margin-bottom:20px;
+
+}
+
+.input-group label{
+
+font-weight:600;
+
+margin-bottom:8px;
+
+}
+
+.input-group input{
+
+padding:15px;
+
+font-size:17px;
+
+border:1px solid #d1d5db;
+
+border-radius:10px;
+
+outline:none;
+
+}
+
+.bmi-card{
+
+margin-top:30px;
+
+padding:35px;
+
+background:#eff6ff;
+
+border-radius:15px;
+
+text-align:center;
+
+}
+
+.bmi-card h1{
+
+font-size:55px;
+
+color:#2563eb;
+
+margin:15px 0;
+
+}
+
+.bmi-card p{
+
+font-size:22px;
+
+font-weight:bold;
+
+}
