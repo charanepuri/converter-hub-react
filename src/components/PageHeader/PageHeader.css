@@ -1,56 +1,68 @@
 .page-navigation{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:30px;
+    gap:15px;
+    flex-wrap:wrap;
+}
 
-display:flex;
-
-justify-content:space-between;
-
-margin-bottom:30px;
-
+.nav-buttons-left{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    flex-wrap:wrap;
 }
 
 .back-button,
 .home-button{
-
-padding:10px 20px;
-
-display:flex;
-
-align-items:center;
-
-gap:8px;
-
-border:none;
-
-border-radius:8px;
-
-cursor:pointer;
-
-color:white;
-
-font-size:15px;
-
+    padding:10px 20px;
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    color:white;
+    font-size:15px;
+    font-weight:600;
+    transition:.3s;
 }
 
 .back-button{
-
-background:#2563eb;
-
+    background:#2563eb;
 }
 
 .home-button{
-
-background:#10b981;
-
+    background:#10b981;
 }
 
 .back-button:hover{
-
-background:#1d4ed8;
-
+    background:#1d4ed8;
+    transform:translateX(-3px);
 }
 
 .home-button:hover{
+    background:#059669;
+    transform:translateY(-2px);
+}
 
-background:#059669;
+@media(max-width:600px){
+    .page-navigation{
+        flex-direction:row;
+        justify-content:space-between;
+    }
 
+    .nav-buttons-left{
+        flex:1;
+        gap:8px;
+    }
+
+    .back-button,
+    .home-button{
+        flex:1;
+        justify-content:center;
+        padding:9px 12px;
+        font-size:14px;
+    }
 }

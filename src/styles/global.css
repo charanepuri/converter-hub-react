@@ -156,6 +156,7 @@ textarea{
    Dark Theme
 =========================== */
 
+:root[data-theme="dark"],
 body[data-theme="dark"]{
 
     --bg:#0F172A;
@@ -180,6 +181,135 @@ body[data-theme="dark"]{
 
     --shadow:0 8px 25px rgba(0,0,0,.35);
 
+}
+
+/* Universal Theme Button */
+.theme-btn{
+    width:44px;
+    height:44px;
+    border:none;
+    border-radius:50%;
+    background:#2563EB;
+    color:white;
+    display:inline-flex;
+    justify-content:center;
+    align-items:center;
+    font-size:18px;
+    cursor:pointer;
+    transition:.3s;
+    flex-shrink:0;
+}
+
+.theme-btn:hover{
+    transform:rotate(20deg);
+    background:#1D4ED8;
+}
+
+/* ===========================
+   Dark Theme Component Overrides
+=========================== */
+
+body[data-theme="dark"] .converter-content,
+body[data-theme="dark"] .about-section {
+    background: var(--card) !important;
+    color: var(--text) !important;
+    border: 1px solid var(--border) !important;
+    box-shadow: var(--shadow) !important;
+}
+
+body[data-theme="dark"] .card,
+body[data-theme="dark"] .tool-card,
+body[data-theme="dark"] .stats div,
+body[data-theme="dark"] .feature-grid div {
+    background: var(--card) !important;
+    color: var(--text) !important;
+    border: 1px solid var(--border) !important;
+}
+
+body[data-theme="dark"] .card h3,
+body[data-theme="dark"] .tool-card h3 {
+    color: var(--text) !important;
+}
+
+body[data-theme="dark"] .result-card,
+body[data-theme="dark"] .result-box,
+body[data-theme="dark"] .bmi-card,
+body[data-theme="dark"] .interest-card,
+body[data-theme="dark"] .tip-card,
+body[data-theme="dark"] .discount-card,
+body[data-theme="dark"] .currency-result,
+body[data-theme="dark"] .formula-card,
+body[data-theme="dark"] .color-info div,
+body[data-theme="dark"] .stats-grid div {
+    background: rgba(15, 23, 42, 0.75) !important;
+    color: var(--text) !important;
+    border: 1px solid var(--border) !important;
+    box-shadow: none !important;
+}
+
+body[data-theme="dark"] .result-card div,
+body[data-theme="dark"] .interest-card div,
+body[data-theme="dark"] .tip-card div,
+body[data-theme="dark"] .discount-card div {
+    border-bottom: 1px solid var(--border) !important;
+    color: var(--text) !important;
+}
+
+body[data-theme="dark"] .result-card h4,
+body[data-theme="dark"] .about-section p,
+body[data-theme="dark"] .about-section ul {
+    color: var(--text-light) !important;
+}
+
+body[data-theme="dark"] input,
+body[data-theme="dark"] select,
+body[data-theme="dark"] textarea,
+body[data-theme="dark"] .input-field,
+body[data-theme="dark"] .unit-select,
+body[data-theme="dark"] .text-area,
+body[data-theme="dark"] .search-box input,
+body[data-theme="dark"] .input-group input,
+body[data-theme="dark"] .input-group select,
+body[data-theme="dark"] .group input,
+body[data-theme="dark"] .group select,
+body[data-theme="dark"] .currency-group input {
+    background: #0f172a !important;
+    color: #f8fafc !important;
+    border: 1px solid var(--border) !important;
+}
+
+body[data-theme="dark"] input:focus,
+body[data-theme="dark"] select:focus,
+body[data-theme="dark"] textarea:focus,
+body[data-theme="dark"] .input-field:focus,
+body[data-theme="dark"] .text-area:focus {
+    border-color: var(--primary) !important;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.25) !important;
+}
+
+body[data-theme="dark"] input::placeholder,
+body[data-theme="dark"] textarea::placeholder {
+    color: #64748b !important;
+}
+
+body[data-theme="dark"] select option,
+body[data-theme="dark"] .unit-select option {
+    background: #1e293b !important;
+    color: #f8fafc !important;
+}
+
+body[data-theme="dark"] .saved {
+    background: rgba(16, 185, 129, 0.2) !important;
+    color: #4ade80 !important;
+    border: 1px solid rgba(16, 185, 129, 0.4) !important;
+}
+
+body[data-theme="dark"] .picker-preview {
+    border-color: #334155 !important;
+}
+
+body[data-theme="dark"] .navbar {
+    border-bottom: 1px solid var(--border);
 }
 
 /* ===========================

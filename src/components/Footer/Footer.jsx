@@ -2,6 +2,7 @@ import {
     FaGithub,
     FaLinkedin,
     FaGlobe,
+    FaFilePdf,
 } from "react-icons/fa";
 
 import "./Footer.css";
@@ -32,6 +33,38 @@ function Footer() {
                     React.js, JavaScript, HTML5, CSS3, React Router, and other modern web technologies.
 
                 </p>
+
+                <div className="footer-repo-section">
+
+                    <h3 className="footer-section-subtitle">
+                        This Repository
+                    </h3>
+
+                    <div className="footer-links footer-repo-links">
+
+                        <a
+                            href="https://github.com/charanepuri/converter-hub-react"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="footer-repo-btn"
+                        >
+                            <FaGithub />
+                            GitHub Repository
+                        </a>
+
+                        <a
+                            href={`${import.meta.env.BASE_URL}Converter%20Hub%20Documentation.pdf`}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="footer-repo-btn"
+                        >
+                            <FaFilePdf />
+                            Documentation
+                        </a>
+
+                    </div>
+
+                </div>
 
                 <div className="footer-links">
 

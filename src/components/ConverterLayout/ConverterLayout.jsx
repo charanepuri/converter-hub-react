@@ -3,7 +3,10 @@ import { useNavigate } from "react-router-dom";
 import {
     FaArrowLeft,
     FaHome,
+    FaMoon,
+    FaSun,
 } from "react-icons/fa";
+import { useTheme } from "../../context/ThemeContext";
 
 import "./ConverterLayout.css";
 
@@ -16,6 +19,7 @@ function ConverterLayout({
 }) {
 
     const navigate = useNavigate();
+    const { theme, toggleTheme } = useTheme();
 
     return (
 
@@ -23,34 +27,47 @@ function ConverterLayout({
 
             <div className="navigation-buttons">
 
+                <div className="nav-buttons-left">
+
+                    <button
+                        className="back-button"
+                        onClick={() => navigate(-1)}
+                    >
+
+                        <FaArrowLeft />
+
+                        <span>
+
+                            Back
+
+                        </span>
+
+                    </button>
+
+                    <button
+                        className="home-button"
+                        onClick={() => navigate("/")}
+                    >
+
+                        <FaHome />
+
+                        <span>
+
+                            Home
+
+                        </span>
+
+                    </button>
+
+                </div>
+
                 <button
-                    className="back-button"
-                    onClick={() => navigate(-1)}
+                    className="theme-btn"
+                    onClick={toggleTheme}
+                    title="Toggle Theme"
+                    aria-label="Toggle Theme"
                 >
-
-                    <FaArrowLeft />
-
-                    <span>
-
-                        Back
-
-                    </span>
-
-                </button>
-
-                <button
-                    className="home-button"
-                    onClick={() => navigate("/")}
-                >
-
-                    <FaHome />
-
-                    <span>
-
-                        Home
-
-                    </span>
-
+                    {theme === "light" ? <FaMoon /> : <FaSun />}
                 </button>
 
             </div>
